@@ -6,34 +6,34 @@ authors = [{ name = "dina", email = "beheradinabandhu50@gmail.com" }]
 requires-python = ">=3.12"
 dependencies = [
     "alembic>=1.20.1",
-    "arize-phoenix-otel>=0.17.3",
+    "arize-phoenix-otel>=0.17.5",
     "asyncpg>=0.32.0",
-    "fastapi>=0.165.0",
-    "google-adk[db]~=2.15.1",
-    "httpx>=0.28.1",
-    "litellm>=1.111.0",
+    "fastapi>=0.170.1",
+    "google-adk[db]~=2.17.1",
+    "httpx>=0.29.0",
+    "litellm>=1.115.1",
     "mem0ai~=2.2.1",
-    "ollama>=0.6.3",
-    "openinference-instrumentation-google-adk>=1.1.9",
-    "pydantic-settings>=2.16.3",
-    "sqlmodel>=0.0.50",
-    "uvicorn[standard]>=0.54.0",
+    "ollama>=0.6.5",
+    "openinference-instrumentation-google-adk>=1.1.13",
+    "pydantic-settings>=2.16.4",
+    "sqlmodel>=0.0.55",
+    "uvicorn[standard]>=0.58.0",
 ]
 
 [project.scripts]
 shuhari = "shuhari:main"
 
 [build-system]
-requires = ["uv_build>=0.8.0,<0.14"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
  "pytest>=9.2.0",
  "pytest-asyncio>=1.5.0",
  "pytest-cov>=7.1.0",
- "ruff>=0.17.6",
+ "ruff>=0.17.8",
 ]
 
 [tool.ruff]
